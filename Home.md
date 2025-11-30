@@ -267,22 +267,22 @@ Esta parte do código define a barra de ações e navegação da tela de Perfil.
 Este print mostra os componentes de entrada de texto da tela de Login. O TextFormField do e-mail é ligado ao _emailCtrl e possui um validador que exige o preenchimento. O TextFormField da senha é ligado ao _senhaCtrl e usa a propriedade obscureText: !_senhaVisivel para esconder o texto, ligada ao suffixIcon (o ícone de olho). O IconButton no suffixIcon alterna o estado booleano _senhaVisivel via setState(), permitindo ao usuário exibir ou ocultar a senha digitada.
 
 # Widgets utilizados
-Scaffold - Define o esqueleto básico da tela e o fundo.
-Column - Organiza os widgets verticalmente.
-Row - Organiza os widgets horizontalmente.
-SafeArea - Garante que o conteúdo não seja obscurecido por barras de status do dispositivo.
-Expanded - Faz um widget preencher todo o espaço restante disponível na tela.
-SizedBox - Adiciona espaçamento fixo ou define o tamanho exato de um componente.
-SingleChildScrollView - Permite que o conteúdo interno seja rolável quando excede o tamanho vertical da tela.
-TextFormField - Usado para capturar dados (Email, Senha) na tela de Login.
-ElevatedButton - Botão principal de ação.
-OutlinedButton - Botão de contorno usado para ações secundárias.
-IconButton - Botão que exibe um ícone clicável (setas de navegação, Logout, Perfil).
-CircularProgressIndicator - Exibe o indicador visual de carregamento quando os dados estão sendo buscados.
-Image.asset - Exibe imagens salvas na pasta assets do projeto (fotos de projetos).
-Image.memory - Exibe a assinatura decodificando a string Base64 salva no localStorage.
-ListTile	Componente usado para construir cada item na lista de sugestões de busca.
-ListView.builder	Constrói a lista de widgets de forma dinâmica e eficiente (usado para as sugestões).
-RepaintBoundary	Define a área que deve ser capturada e convertida em imagem (usado na tela Assinatura).
-CustomPaint	Utilizado para desenhar caminhos personalizados na tela (usado com _SignaturePainter para o traço).
-GestureDetector	Captura as interações de toque e arrasto do usuário na área de desenho da assinatura.
+* Scaffold - Define o esqueleto básico da tela e o fundo.
+* Column - Organiza os widgets verticalmente.
+* Row - Organiza os widgets horizontalmente.
+* SafeArea - Garante que o conteúdo não seja obscurecido por barras de status do dispositivo.
+* Expanded - Faz um widget preencher todo o espaço restante disponível na tela.
+* SizedBox - Adiciona espaçamento fixo ou define o tamanho exato de um componente.
+* SingleChildScrollView - Permite que o conteúdo interno seja rolável quando excede o tamanho vertical da tela.
+* TextFormField - Usado para capturar dados (Email, Senha) na tela de Login.
+* ElevatedButton - Botão principal de ação.
+* OutlinedButton - Botão de contorno usado para ações secundárias.
+* IconButton - Botão que exibe um ícone clicável (setas de navegação, Logout, Perfil).
+* CircularProgressIndicator - Exibe o indicador visual de carregamento quando os dados estão sendo buscados.
+* Image.asset - Exibe imagens salvas na pasta assets do projeto (fotos de projetos).
+* Image.memory - Exibe a assinatura decodificando a string Base64 salva no localStorage.
+* ListTile	Componente usado para construir cada item na lista de sugestões de busca.
+* ListView.builder	Constrói a lista de widgets de forma dinâmica e eficiente (usado para as sugestões).
+* RepaintBoundary	Define a área que deve ser capturada e convertida em imagem (usado na tela Assinatura).
+* CustomPaint	Utilizado para desenhar caminhos personalizados na tela (usado com _SignaturePainter para o traço).
+* GestureDetector	Captura as interações de toque e arrasto do usuário na área de desenho da assinatura.
